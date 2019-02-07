@@ -1,8 +1,8 @@
-### Learning Spring and Spring Boot
+# Learning Spring and Spring Boot
 
 Vedret Hrvanovic Vedret.hrvanovic@gmail.com
 
-## Exercises
+## Exercise
 1. Creating a New Project
 1.	Go to http://start.spring.io to access the Spring Initializr
 2.	In the "Generate a" drop-down, switch from "Maven Project" to "Gradle Project"
@@ -20,11 +20,22 @@ from Eclipse terminal run the following command:
 `gradlew eclipse`
 
 
-a.	Now you should be able to import the project into Eclipse as an existing Eclipse project (File → Import… → General → Existing Projects Into Workspace)
+Now you should be able to import the project into Eclipse as an existing Eclipse project (File → Import… → General → Existing Projects Into Workspace)
 As part of the import process, the IDE will download all the required dependencies
 Open the file src/main/java/com/SpringBootJpa/demo/DemoApplication.java and note that it contains a standard Java "main" method (with signature: public static void main(String[] args))
-10.	Start the application by running this method. There won’t be any web components available yet, but you can see the start up of the application in the command window.
+Start the application by running this method. There won’t be any web components available yet, but you can see the start up of the application in the command window.
+
+## Implementing the CRUD layer using JPA
+
+. For this exercise,we’ll use a domain class called Officer. An Officer will have a generated id of type Integer, strings for firstName and lastName, and a Rank. The Rank will be a Java enum.
+. First define the Rank enum in the com.SpringBootJpa.demo.entities package and give it a few constants:
+
+`public enum Rank {
+    ENSIGN, LIEUTENANT, COMMANDER, CAPTAIN, COMMODORE, ADMIRAL
+}`
+. Now add the Officer class in the com.SpringBootJpa.demo.entities package with the attributes as specified.
 
 
 
-1.	For this exercise,we’ll use a domain class called Officer. An Officer will have a generated id of type Integer, strings for firstName and lastName, and a Rank. The Rank will be a Java enum.
+
+
