@@ -1,0 +1,30 @@
+### Learning Spring and Spring Boot
+
+Vedret Hrvanovic Vedret.hrvanovic@gmail.com
+
+## Exercises
+1. Creating a New Project
+1.	Go to http://start.spring.io to access the Spring Initializr
+2.	In the "Generate a" drop-down, switch from "Maven Project" to "Gradle Project"
+3.	Specify the Group as SpringBootJpa and the Artifact as demo
+4.	Add the "JPA" and "H2" dependencies
+5.	Click the "Generate Project" button to download a zip file containing the project files
+6.	Unzip the downloaded "demo.zip" file into any directory you like (but remember where it is)
+7.	Import the project into your IDE:
+
+If you are using Spring Tool Suite (or any other Eclipse-based tool), generate an Eclipse project using the included gradlew script: 
+
+Navigate to the project root directory  
+edit build.gradle and  add new line , `apply plugin: 'java'`
+from Eclipse terminal run the following command:
+`gradlew eclipse`
+
+
+a.	Now you should be able to import the project into Eclipse as an existing Eclipse project (File → Import… → General → Existing Projects Into Workspace)
+As part of the import process, the IDE will download all the required dependencies
+Open the file src/main/java/com/SpringBootJpa/demo/DemoApplication.java and note that it contains a standard Java "main" method (with signature: public static void main(String[] args))
+10.	Start the application by running this method. There won’t be any web components available yet, but you can see the start up of the application in the command window.
+
+
+
+1.	For this exercise,we’ll use a domain class called Officer. An Officer will have a generated id of type Integer, strings for firstName and lastName, and a Rank. The Rank will be a Java enum.
