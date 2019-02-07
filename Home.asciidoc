@@ -29,11 +29,16 @@ Start the application by running this method. There won’t be any web component
 
 . For this exercise,we’ll use a domain class called Officer. An Officer will have a generated id of type Integer, strings for firstName and lastName, and a Rank. The Rank will be a Java enum.
 . First define the Rank enum in the com.SpringBootJpa.demo.entities package and give it a few constants:
-
 `public enum Rank {
     ENSIGN, LIEUTENANT, COMMANDER, CAPTAIN, COMMODORE, ADMIRAL
 }`
-. Now add the Officer class in the com.SpringBootJpa.demo.entities package with the attributes as specified.
+
+. Now add the Officer class in the `com.SpringBootJpa.demo.entities` package with the attributes as specified in the repository.
+. One of the features of Spring Boot is that you can create and populate database tables by define scripts with the names schema.sql and data.sql in the src/main/resources folder. First define the database table in schema.sql. Create file schema.sql in src/main/resources folder and populate it with atributes from repository.
+. Next populate the table by adding the following INSERT statements in data.sql. Create file data.sql in src/main/resources folder and populate it with atributes from repository
+. When Spring starts up, the framework will automatically create a DB connection pool based on the H2 driver and then create and populate the database tables for you. Now we need a DAO (data access object) interface holding the CRUD methods that will be implemented in the different technologies. Define a Java interface called OfficerDAO in the com.SpringBootJpa.demo.dao package.
+
+
 
 
 
