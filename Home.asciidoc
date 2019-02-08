@@ -57,6 +57,12 @@ src/test/java
 . One of the features of Spring Boot is that you can create and populate database tables by define scripts with the names schema.sql and data.sql in the src/main/resources folder. First define the database table in schema.sql. Create file schema.sql in src/main/resources folder and populate it with atributes from repository.
 . Next populate the table by adding the following INSERT statements in data.sql. Create file data.sql in src/main/resources folder and populate it with atributes from repository
 . When Spring starts up, the framework will automatically create a DB connection pool based on the H2 driver and then create and populate the database tables for you. Now we need a DAO (data access object) interface holding the CRUD methods that will be implemented in the different technologies. Define a Java interface called OfficerDAO in the com.SpringBootJpa.demo.dao package.
+. Create a class called JpaOfficerDAO that implements the OfficerDAO interface and adds an EntityManagerFactory as an attribute.
+The @PersistenceContext annotation is used to inject an entity manager into the DAO. Normally we would also need to make the class transactional, but in keeping with common practice that can be handled in a service layer. In this particular case, however, we’ll so the transactions in the tests.
+The implementations of the individual methods is very simple. Since this is a course on Spring and not on JPA, they are given here without comment. Add them to the JpaOfficerDAO class
+. We need a test case to make sure everything is working properly. Create a test class called JpaOfficerDAOTest that autowires in the DAO class. Populate attributes as specified in the repository.
+. Edit application.properties
+. Run JpaOfficerDAOTest Make sure all the tests work properly, then you’re finished.
 
 
 
