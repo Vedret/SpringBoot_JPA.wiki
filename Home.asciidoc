@@ -27,6 +27,24 @@ Start the application by running this method. There won’t be any web component
 
 ## Implementing the CRUD layer using JPA
 
+src/main/java
+	+com.SpringBootJpa.demo
+		>DemoApplication.java
+	+com.SpringBootJpa.demo.dao
+		>JpaOfficerDAO.java
+		>OfficerDao.java
+	+com.SpringBootJpa.demo.entities
+		>Officer.java
+		>Rank.java
+src/main/resources
+	application.properties
+	data.sql
+	schema.sql
+src/test/java
+	+com.SpringBootJpa.demo
+	>
+	>JpaOfficerDaoTest.java
+
 
 . For this exercise,we’ll use a domain class called Officer. An Officer will have a generated id of type Integer, strings for firstName and lastName, and a Rank. The Rank will be a Java enum.
 . First define the Rank enum in the com.SpringBootJpa.demo.entities package and give it a few constants:
