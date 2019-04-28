@@ -15,7 +15,7 @@ Vedret Hrvanovic Vedret.hrvanovic@gmail.com
 If you are using Spring Tool Suite (or any other Eclipse-based tool), generate an Eclipse project using the included gradlew script: 
 
 Navigate to the project root directory  
-edit build.gradle and  add new line , `apply plugin: 'java'`
+edit build.gradle and  add new line , `apply plugin: 'eclpse'`
 from Eclipse terminal run the following command:
 `gradlew eclipse`
 
